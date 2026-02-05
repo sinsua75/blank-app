@@ -11,7 +11,7 @@ if 'private_suggestions' not in st.session_state:
 
 # --- 제목 및 설명 ---
 st.title("온라인 건의함 📝 ")
-st.write("여러분의 소중한 의견을세요.")
+st.write("여러분의 소중한 의견을 남겨주세요.")
 
 # --- 탭 구성: 건의하기와 공개 건의함 보기 ---
 tab1, tab2 = st.tabs(["건의하기", "공개 건의함 보기"])
