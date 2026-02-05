@@ -7,7 +7,7 @@ import datetime
 if 'public_suggestions' not in st.session_state:
     st.session_state.public_suggestions = pd.DataFrame(columns=['이름', '내용', '날짜', '댓글'])
 if 'private_suggestions' not in st.session_state:
-    st.session_state.private_suggestions = pd.DataFrame(columns=['이름', '내용', '날짜'])
+    st.session_state.private_suggestions = pd.DataFrame(columns=['이', '내용', '날짜'])
 
 # --- 제목 및 설명 ---
 st.title("온라인 건의함 📝 ")
